@@ -1,0 +1,8 @@
+Oct 14 02:10:01 srv-web-01 sshd[8101]: Failed password for invalid user admin from 198.51.100.42 port 52410 ssh2
+Oct 14 02:10:09 srv-web-01 sshd[8103]: Failed password for deploy from 198.51.100.42 port 52414 ssh2
+Oct 14 02:10:18 srv-web-01 sshd[8105]: Failed password for deploy from 198.51.100.42 port 52419 ssh2
+Oct 14 02:10:27 srv-web-01 sshd[8108]: Failed password for deploy from 198.51.100.42 port 52422 ssh2
+Oct 14 02:11:04 srv-web-01 sshd[8112]: Accepted password for deploy from 198.51.100.42 port 52430 ssh2
+Oct 14 02:12:40 srv-web-01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/cp /tmp/app.conf /etc/nginx/sites-enabled/app.conf
+Oct 14 02:13:05 srv-web-01 systemd[1]: Reloading nginx.service - A high performance web server.
+Oct 14 03:05:12 srv-web-01 sshd[8340]: session opened for user backup_svc by (uid=0)

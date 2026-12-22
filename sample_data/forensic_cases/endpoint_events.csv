@@ -1,0 +1,4 @@
+timestamp,event_type,host,user,ip,message
+2026-10-14T02:12:45Z,FILE_OR_CONFIG_CHANGE,srv-web-01,deploy,198.51.100.42,modified /etc/nginx/sites-enabled/app.conf
+2026-10-14T02:13:02Z,NETWORK_CONNECTION,srv-web-01,root,198.51.100.42,UFW ALLOW inbound tcp/443 from 198.51.100.42
+2026-10-14T03:06:00Z,FILE_OR_CONFIG_CHANGE,srv-web-01,backup_svc,,created /var/backups/nightly_snapshot.tar.gz

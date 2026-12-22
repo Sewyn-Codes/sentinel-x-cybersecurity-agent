@@ -1,0 +1,7 @@
+2026-10-14T08:12:00Z web-prod-01 systemd[1]: Starting nginx.service - A high performance web server and a reverse proxy server...
+2026-10-14T08:12:00Z web-prod-01 nginx[4321]: nginx: [emerg] unexpected end of file, expecting ";" or "}" in /etc/nginx/sites-enabled/app.conf:48
+2026-10-14T08:12:00Z web-prod-01 systemd[1]: nginx.service: Control process exited, code=exited, status=1/FAILURE
+2026-10-14T08:12:00Z web-prod-01 systemd[1]: Failed to start nginx.service - A high performance web server and a reverse proxy server.
+2026-10-14T08:12:02Z web-prod-01 app-setup[4390]: Permission denied opening /etc/app/app.conf (mode 0777)
+2026-10-14T08:12:04Z web-prod-01 kernel: [ 1421.88] systemd-journald[288]: No space left on device (98% /var/log)
+2026-10-14T08:12:06Z web-prod-01 healthcheck[4412]: ERROR http://127.0.0.1:443/health returned status 502 Bad Gateway

@@ -1,0 +1,5 @@
+[   12.401201] EXT4-fs error (device sda1): ext4_lookup:1704: inode #409218: comm systemd: deleted inode referenced
+[   12.419822] EXT4-fs (sda1): remounting filesystem read-only
+[   13.004111] systemd[1]: Failed to mount /var/lib/data.
+[   13.112004] systemd[1]: Dependency failed for Local File Systems.
+[   13.220190] systemd[1]: Entering emergency mode.

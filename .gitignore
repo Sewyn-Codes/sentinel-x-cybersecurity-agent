@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Database and runtime data
+*.db
+*.sqlite
+*.sqlite3
+backend/data/evidence_store/
+backend/data/reports/
+backend/data/workspace/
+backend/data/sentinel_x.db
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# Environment & secrets
+.env
+.env.local
+*.pem
+*.key
+
+# Local upload staging
+sentinel-x-github-upload/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
